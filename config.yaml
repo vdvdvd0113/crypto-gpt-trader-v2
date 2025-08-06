@@ -1,0 +1,18 @@
+api_key: ""
+api_secret: ""
+base_currency: "USDT"
+trade_symbols:
+  - BTCUSDT
+  - ETHUSDT
+  - BNBUSDT
+  - SOLUSDT
+  - ADAUSDT
+  - XRPUSDT
+  - DOGEUSDT
+  - DOTUSDT
+  - AVAXUSDT
+  - TONUSDT
+simulated_mode: true
+threshold_buy: -1.5
+threshold_sell: 2.0
+gpt_enabled: true

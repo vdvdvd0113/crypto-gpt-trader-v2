@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Crypto Trader Dashboard</title>
+</head>
+<body>
+  <h1>📊 Crypto Trader Dashboard</h1>
+  <table border="1">
+    <tr>
+      <th>Symbol</th>
+      <th>Price</th>
+      <th>Change (%)</th>
+      <th>Decision</th>
+      <th>GPT Advice</th>
+    </tr>
+    {% for row in rows %}
+    <tr>
+      <td>{{ row.symbol }}</td>
+      <td>{{ row.price }}</td>
+      <td>{{ row.change }}</td>
+      <td>{{ row.decision }}</td>
+      <td>{{ row.gpt }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+</body>
+</html>
